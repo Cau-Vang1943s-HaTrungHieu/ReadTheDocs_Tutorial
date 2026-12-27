@@ -14,5 +14,4 @@ sphinx:
 
 formats:
   - pdf
-  - html
   - epub
